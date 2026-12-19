@@ -1,0 +1,2 @@
+71d478e758b320be29c423152fa4263b29073af269c62e4b8e1ad3c3b0b089f1  WickedMeter-0.3-Setup.zip
+9ed88f0ff88da30669dbcedbd181053ac0a02482921fcac4ae573f7285e391ad  WickedMeter-0.3.zip
