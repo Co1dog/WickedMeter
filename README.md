@@ -3,15 +3,13 @@
 <p align="center">
   <strong>《恶意不息》联机伤害统计</strong><br>
   No Rest for the Wicked · Co-op Damage Meter<br>
-  <sub>Windows x64　·　v0.3 实验版　·　非官方 Mod</sub>
+  <sub>Windows x64　·　v0.4 实验版　·　非官方 Mod</sub>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Co1dog/WickedMeter/releases/download/v0.3/WickedMeter-0.3-Setup.zip"><strong>下载安装版</strong></a>
+  <a href="https://github.com/Co1dog/WickedMeter/releases/download/v0.4/WickedMeter-0.4-Setup.zip"><strong>下载安装版</strong></a>
  　·　
-  <a href="https://github.com/Co1dog/WickedMeter/releases/download/v0.3/WickedMeter-0.3.zip">下载手动版</a>
- 　·　
-  <a href="https://github.com/Co1dog/WickedMeter/releases/tag/v0.3">版本说明</a>
+  <a href="https://github.com/Co1dog/WickedMeter/releases/tag/v0.4">版本说明</a>
 </p>
 
 <p align="center">
